@@ -33,7 +33,9 @@ In scikit-learn, GMM, VBGMM and DPGMM are all implemented. However, their source
     - [VBGMM DPGMM derivation](http://scikit-learn.org/dev/modules/dp-derivation.html#the-updates) The derivations in these pages are not consistent with the text book [8].
 * Testing
     - It seems VBGMM and DPGMM are not tested comprehensively.
+
 ### Theory and Implementation
+
 #### Mathematical Derivations
 PRML book [8] gives detailed updating equations for Gaussian mixture models and variational inferences for GMM, although some steps of updating parameters of Normal-Wishart distributions are skipped. Blei's paper [10] gives variational inference steps for Dirichlet process mixtures for exponential distributions. Although Gaussian distribution is one of exponential distributions, detailed updating functions should be derived. Existing implementations have three types of covariance matrices to be estimated, ```spherical```, ```tied```, and ```full```. In this step, I will represent detailed updating equations for all types of models and keep notation clean and consistent.
 
