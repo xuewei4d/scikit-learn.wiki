@@ -76,6 +76,6 @@ As [Issue 2454](https://github.com/scikit-learn/scikit-learn/issues/2454) pointe
 10. Blei, David M., and Michael I. Jordan. "Variational inference for Dirichlet process mixtures." Bayesian analysis 1.1 (2006): 121-143.
 
 ## Past Work
-[[MRG + 1] Deprecate estimator_params in RFE and RFECV](https://github.com/scikit-learn/scikit-learn/pull/4368)
-[[MRG + 1] Friendly error on KNeighbors(n_neighbors=0 or not convertible to int)](https://github.com/scikit-learn/scikit-learn/pull/4312)
-[[MRG] implement balanced_accuracy_score](https://github.com/scikit-learn/scikit-learn/pull/4300)
+* [[MRG + 1] Deprecate estimator_params in RFE and RFECV](https://github.com/scikit-learn/scikit-learn/pull/4368)
+* [[MRG + 1] Friendly error on KNeighbors(n_neighbors=0 or not convertible to int)](https://github.com/scikit-learn/scikit-learn/pull/4312)
+* [[MRG] implement balanced_accuracy_score](https://github.com/scikit-learn/scikit-learn/pull/4300)
