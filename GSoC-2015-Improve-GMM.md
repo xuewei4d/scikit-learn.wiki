@@ -47,7 +47,7 @@ In GMM, the parameters are estimated using EM method. In each iterations, E-step
 DPGMM is another mixture models, which uses Dirichlet process as a nonparametric prior of the distribution parameters. It is more flexible than GMM, since the number of components could vary according to the data. The simplest way to infer DPGMM is Monte-Carlo Markov chain (MCMC), but it is generally slow to converge. In Blei's paper [10], truncated variational inference is proposed which has better convergence time. In this step, I will implement the variational inference following Blei's paper [10].
 
 #### Testing
-As [Issue 2454](https://github.com/scikit-learn/scikit-learn/issues/2454) pointed out, there are some potential bugs in current implementation. It cannot pass the toy tests. The test cases seems even not done for VBGMM and DPGMM. The testing cases will be comprehensive, and focus on the following aspects. Several IPython Notebooks will be demonstrated as well.
+As [Issue 2454](https://github.com/scikit-learn/scikit-learn/issues/2454) pointed out, there are some potential bugs in current implementation. It cannot pass the toy tests. The test cases seems even not done for VBGMM and DPGMM. The testing cases will be comprehensive, and focus on the following aspects. Several IPython Notebook will be demonstrated as well.
 
 * Interface coherence 
 * Correctness
@@ -74,3 +74,8 @@ As [Issue 2454](https://github.com/scikit-learn/scikit-learn/issues/2454) pointe
 8. Bishop, Christopher M. Pattern recognition and machine learning. Vol. 4. No. 4. New York: springer, 2006.
 9. Murphy, Kevin P. Machine learning: a probabilistic perspective. MIT press, 2012.
 10. Blei, David M., and Michael I. Jordan. "Variational inference for Dirichlet process mixtures." Bayesian analysis 1.1 (2006): 121-143.
+
+## Past Work
+[[MRG + 1] Deprecate estimator_params in RFE and RFECV](https://github.com/scikit-learn/scikit-learn/pull/4368)
+[[MRG + 1] Friendly error on KNeighbors(n_neighbors=0 or not convertible to int)](https://github.com/scikit-learn/scikit-learn/pull/4312)
+[[MRG] implement balanced_accuracy_score](https://github.com/scikit-learn/scikit-learn/pull/4300)
