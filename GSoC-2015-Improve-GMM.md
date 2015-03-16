@@ -56,10 +56,10 @@ As [Issue 2454](https://github.com/scikit-learn/scikit-learn/issues/2454) pointe
 
 ### Time line
 * Week 1 (May 25 - May 31) : Mathematical Derivation
-* Week 2, 3 (Jun 1 - Jun 14) : Clean GMM
-* Week 4, 5 (Jun 15 - Jun 28) : VBGMM and Testing
-* Week 6, 7 (Jun 29 - July 12) : VBGMM DPGMM and Testing
-* Week 8, 9 (July 13 - July 26) : DPGMM and Testing
+* Week 2, 3 (Jun 1 - Jun 14) : Cleaning GMM
+* Week 4, 5 (Jun 15 - Jun 28) : Implementing VBGMM and Testing
+* Week 6, 7 (Jun 29 - July 12) : Implementing VBGMM, DPGMM and Testing
+* Week 8, 9 (July 13 - July 26) : Implementing DPGMM and Testing
 * Week 10, 11 (July 27 - Aug 9) : Testing
 * Week 12 (Aug 10 - Aug 16) : Documentation
 
